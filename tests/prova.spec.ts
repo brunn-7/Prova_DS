@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-const MEU_RM   = 'COLOQUE AQUI SEU RM'
+const MEU_RM   = '251642'
 const BASE_URL = 'https://prova.carvalho.cc';
 
 test('submissão completa da prova', async ({ browser }) => {
@@ -44,13 +44,44 @@ test('submissão completa da prova', async ({ browser }) => {
   await page.getByLabel("Don't Repeat Yourself — evite duplicar conhecimento ou lógica").click()
   await page.getByRole("button", {name : "Próxima"}).click()
 
+  await page.getByLabel("Executa uma função de configuração antes de cada caso de teste individualmente").click()
+  await page.getByRole("button", {name : "Próxima"}).click()
+
   await page.getByLabel("Para manter o teste rápido e determinístico, sem depender de um serviço externo").click()
   await page.getByRole("button", {name : "Próxima"}).click()
+
+  await page.getByLabel("Teste de integração").click()
+  await page.getByRole("button", {name : "Próxima"}).click()
+
+  await page.getByLabel("Uma tupla com o valor atual do estado e uma função de atualização").click()
+  await page.getByRole("button", {name : "Próxima"}).click()
+
+  await page.getByLabel("Os serviços podem ser implantados, escalados e desenvolvidos de forma independente").click()
+  await page.getByRole("button", {name : "Próxima"}).click()
+
+  await page.getByLabel("Um conjunto de casos de teste agrupados em torno de uma funcionalidade ou preocupação").click()
+  await page.getByRole("button", {name : "Próxima"}).click()
+
+  await page.getByLabel("Testes unitários").click()
+  await page.getByRole("button", {name : "Próxima"}).click()
+
+  await page.getByLabel("Uma função que valida os dados de entrada, salva no banco de dados e envia um e-mail").click()
+  
+  await page.getByRole("button", {name : "Enviar"}).click()
+
+  
+
+  
+
+
+  
+
+  
 
 
   
 
   // Confirmar envio
   // Remover o comentário quando terminar de escrever o código
-  // await expect(page.getByRole('heading', { name: 'Prova enviada!' })).toBeVisible();
+   await expect(page.getByRole('heading', { name: 'Prova enviada!' })).toBeVisible();
 });
