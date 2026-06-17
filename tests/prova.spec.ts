@@ -22,18 +22,32 @@ test('submissão completa da prova', async ({ browser }) => {
 
   await page.getByLabel("Os testes devem ser simples e legíveis — evite complexidade desnecessária").click()
   await page.getByRole("button", {name : "Próxima"}).click()
+
   await page.getByLabel("Executar um efeito colateral (ex: buscar dados, configurar uma inscrição) após a renderização").click()
   await page.getByRole("button", {name : "Próxima"}).click()
+
   await page.getByLabel("Porque são os mais caros de escrever, executar e manter").click()
   await page.getByRole("button", {name : "Próxima"}).click()
+
   await page.getByLabel("A porcentagem do código de produção executada pela suite de testes").click()
   await page.getByRole("button", {name : "Próxima"}).click()
+
   await page.getByLabel("Testa um único trecho de lógica de forma isolada, sem dependências externas").click()
   await page.getByRole("button", {name : "Próxima"}).click()
+
   await page.getByLabel("Quantas vezes a função foi chamada e com quais argumentos").click()
   await page.getByRole("button", {name : "Próxima"}).click()
+
   await page.getByLabel("Incluir na lista de dependências um valor que é reatribuído dentro do próprio efeito").click()
   await page.getByRole("button", {name : "Próxima"}).click()
+
+  await page.getByLabel("Don't Repeat Yourself — evite duplicar conhecimento ou lógica").click()
+  await page.getByRole("button", {name : "Próxima"}).click()
+
+  await page.getByLabel("Para manter o teste rápido e determinístico, sem depender de um serviço externo").click()
+  await page.getByRole("button", {name : "Próxima"}).click()
+
+
   
 
   // Confirmar envio
